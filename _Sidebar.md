@@ -1,2 +1,1 @@
-test
-test
+**The wiki is managed by:** [Rémi Gaffet](https://github.com/PicardRemi)
